@@ -1,0 +1,32 @@
+﻿:root { color-scheme: light; font-family: system-ui, -apple-system, "Yu Gothic", "Meiryo", sans-serif; color: #243349; background: #f7f9fc; font-size: 16px; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.85; overflow-wrap: anywhere; }
+.wrap { width: min(100% - 40px, 720px); margin-inline: auto; }
+.site-header { background: #fff; border-bottom: 1px solid #dce4ed; }
+.brand { display: flex; align-items: center; gap: 14px; min-height: 84px; line-height: 1.4; }
+.brand img { width: 48px; height: 48px; object-fit: contain; }
+.brand-name, .brand-sub { display: block; }
+.brand-name { color: #17365a; font-weight: 700; }
+.brand-sub { color: #60728a; font-size: .8rem; }
+main { padding-block: 48px 64px; }
+h1, h2, h3 { color: #17365a; line-height: 1.45; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.15rem); margin: 0 0 24px; }
+h2 { font-size: 1.35rem; margin: 0 0 20px; }
+h3 { font-size: 1.05rem; margin: 0 0 8px; }
+p { margin: 0 0 1em; }
+.lead { font-size: 1.08rem; }
+a { color: #175d9d; text-underline-offset: .18em; }
+a:hover { color: #103d70; }
+a:focus-visible { outline: 3px solid #d49a32; outline-offset: 3px; }
+.button { display: inline-block; background: #214e7a; color: #fff; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+.button:hover { background: #173b60; color: #fff; }
+.note { color: #52657c; font-size: .9rem; }
+section { margin-top: 48px; }
+.faq-item { padding: 20px 0; border-top: 1px solid #dce4ed; }
+.faq-item p { margin-bottom: 0; }
+code { font-family: Consolas, monospace; font-size: .9em; background: #eaf0f6; padding: .15em .35em; border-radius: 3px; }
+.back { font-size: .9rem; margin-bottom: 24px; }
+.policy section { margin-top: 38px; }
+.site-footer { background: #fff; border-top: 1px solid #dce4ed; color: #687a8e; font-size: .85rem; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 22px; }
+@media (max-width: 480px) { .wrap { width: calc(100% - 32px); } main { padding-block: 36px 48px; } section { margin-top: 38px; } }
