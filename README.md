@@ -1,4 +1,4 @@
-﻿# Tagio for Windows サポート
+﻿# TagKnit サポート
 
-Microsoft Store アプリ「Tagio for Windows」のサポートページとプライバシーポリシーです。
+Microsoft Store アプリ「TagKnit」のサポートページとプライバシーポリシーです。
 GitHub Pages で公開する静的サイトです。
